@@ -20,3 +20,7 @@ upstream/odoo/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local initialization records
+CODEX_INIT_ODOO_19.md
+INIT_STATE.md
