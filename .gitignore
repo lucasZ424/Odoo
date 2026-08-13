@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Runtime
+data/
+logs/
+*.log
+
+# Local secrets/config
+.env
+config/odoo.conf
+
+# Upstream checkout is a separate git repository
+upstream/odoo/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# INIT
+INIT_STATE.md
+CODEX_INIT_ODOO_19.md
