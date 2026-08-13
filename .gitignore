@@ -20,7 +20,3 @@ upstream/odoo/
 .idea/
 .DS_Store
 Thumbs.db
-
-# INIT
-INIT_STATE.md
-CODEX_INIT_ODOO_19.md
